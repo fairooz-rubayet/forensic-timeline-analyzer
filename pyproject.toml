@@ -9,7 +9,7 @@ description = "Forensic timeline analyzer: inventories a filesystem snapshot, bu
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "jayemabu-spec" }]
+authors = [{ name = "fairooz-rubayet" }]
 keywords = ["security", "defensive", "auditing"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -27,8 +27,8 @@ test = ["pytest>=7.0"]
 forensic = "forensic.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/jayemabu-spec/forensic-timeline-analyzer"
-Repository = "https://github.com/jayemabu-spec/forensic-timeline-analyzer"
+Homepage = "https://github.com/fairooz-rubayet/forensic-timeline-analyzer"
+Repository = "https://github.com/fairooz-rubayet/forensic-timeline-analyzer"
 
 [tool.setuptools.packages.find]
 where = ["src"]
